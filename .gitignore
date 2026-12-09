@@ -20,3 +20,6 @@ venv/
 
 # Temporary batch predictions
 artifacts/predictions/.temporary_*.csv
+
+# API runtime audit logs
+artifacts/prediction_log.jsonl
