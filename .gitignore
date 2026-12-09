@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Astro
+.astro/
+
+# Temporary files
+*.log
+*.tmp
+
+# Temporary batch predictions
+artifacts/predictions/.temporary_*.csv

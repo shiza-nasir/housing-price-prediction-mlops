@@ -1,7 +1,6 @@
-# PropVal Analytics — Starter Kit Dependencies (Pinned)
-# Add your Milestone 2 (FastAPI, Uvicorn, Pydantic, Streamlit/Gradio, httpx)
-# and Milestone 3 (boto3) pinned dependencies here as you build each layer.
-numpy==2.1.3
-pandas==2.2.3
+﻿# PropVal Analytics - Python 3.14 compatible dependencies
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
 scikit-learn==1.9.1
 joblib==1.6.0

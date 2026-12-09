@@ -1,0 +1,9 @@
+{
+  "record_count": 2064,
+  "mean_prediction": 2.0548813663724377,
+  "min_prediction": 0.4498458400288103,
+  "max_prediction": 5.363541073050767,
+  "extreme_prediction_count": 25,
+  "model_version": "1.0.1",
+  "generated_at": "2026-12-09T15:21:38.862568+00:00"
+}
